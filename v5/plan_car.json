@@ -1,0 +1,722 @@
+[
+ {
+  "id": "L01",
+  "path": "v5/carousels/L01",
+  "title": "4 form mistakes keeping beginners stuck at home",
+  "items": [
+   [
+    "hip-hinge",
+    0
+   ],
+   [
+    "top-hold",
+    0
+   ],
+   [
+    "tuck-l-sit",
+    0
+   ],
+   [
+    "pike-hold",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-03T12:00:00+03:00"
+ },
+ {
+  "id": "L02",
+  "path": "v5/carousels/L02",
+  "title": "4 things killing your progress with no gym",
+  "items": [
+   [
+    "dead-hang",
+    0
+   ],
+   [
+    "push-up",
+    0
+   ],
+   [
+    "hollow-hold",
+    0
+   ],
+   [
+    "assisted-pull-up",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-04T12:00:00+03:00"
+ },
+ {
+  "id": "L03",
+  "path": "v5/carousels/L03",
+  "title": "Fix these 4 and your home workouts finally work",
+  "items": [
+   [
+    "nordic-negative",
+    0
+   ],
+   [
+    "bench-dip",
+    0
+   ],
+   [
+    "hanging-knee-raise",
+    0
+   ],
+   [
+    "pike-push-up",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-05T12:00:00+03:00"
+ },
+ {
+  "id": "L04",
+  "path": "v5/carousels/L04",
+  "title": "4 form mistakes keeping beginners stuck at home",
+  "items": [
+   [
+    "squat",
+    0
+   ],
+   [
+    "negative-pull-up",
+    0
+   ],
+   [
+    "sit-to-stand",
+    0
+   ],
+   [
+    "l-sit",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-06T12:00:00+03:00"
+ },
+ {
+  "id": "L05",
+  "path": "v5/carousels/L05",
+  "title": "4 things killing your progress with no gym",
+  "items": [
+   [
+    "scap-pull",
+    0
+   ],
+   [
+    "knee-plank",
+    0
+   ],
+   [
+    "decline-push-up",
+    0
+   ],
+   [
+    "inverted-row",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-07T12:00:00+03:00"
+ },
+ {
+  "id": "L06",
+  "path": "v5/carousels/L06",
+  "title": "Fix these 4 and your home workouts finally work",
+  "items": [
+   [
+    "wall-push-up",
+    0
+   ],
+   [
+    "side-plank",
+    0
+   ],
+   [
+    "pull-up",
+    0
+   ],
+   [
+    "plank",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-08T12:00:00+03:00"
+ },
+ {
+  "id": "L07",
+  "path": "v5/carousels/L07",
+  "title": "4 form mistakes keeping beginners stuck at home",
+  "items": [
+   [
+    "dip-support",
+    0
+   ],
+   [
+    "bird-dog",
+    0
+   ],
+   [
+    "frog-stand",
+    0
+   ],
+   [
+    "reverse-lunge",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-09T12:00:00+03:00"
+ },
+ {
+  "id": "L08",
+  "path": "v5/carousels/L08",
+  "title": "4 things killing your progress with no gym",
+  "items": [
+   [
+    "incline-push-up",
+    0
+   ],
+   [
+    "knee-push-up",
+    0
+   ],
+   [
+    "split-squat",
+    0
+   ],
+   [
+    "bridge-march",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-10T12:00:00+03:00"
+ },
+ {
+  "id": "L09",
+  "path": "v5/carousels/L09",
+  "title": "Fix these 4 and your home workouts finally work",
+  "items": [
+   [
+    "wall-handstand",
+    0
+   ],
+   [
+    "wall-walk",
+    0
+   ],
+   [
+    "dead-bug",
+    0
+   ],
+   [
+    "dip",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-11T12:00:00+03:00"
+ },
+ {
+  "id": "L10",
+  "path": "v5/carousels/L10",
+  "title": "4 form mistakes keeping beginners stuck at home",
+  "items": [
+   [
+    "snow-angel",
+    0
+   ],
+   [
+    "tuck-hollow",
+    0
+   ],
+   [
+    "prone-w-raise",
+    0
+   ],
+   [
+    "glute-bridge",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-12T12:00:00+03:00"
+ },
+ {
+  "id": "L11",
+  "path": "v5/carousels/L11",
+  "title": "4 things killing your progress with no gym",
+  "items": [
+   [
+    "tempo-push-up",
+    0
+   ],
+   [
+    "assisted-pistol",
+    0
+   ],
+   [
+    "calf-raise",
+    0
+   ],
+   [
+    "hip-hinge",
+    1
+   ]
+  ],
+  "publishAt": "2026-12-13T12:00:00+03:00"
+ },
+ {
+  "id": "L12",
+  "path": "v5/carousels/L12",
+  "title": "Fix these 4 and your home workouts finally work",
+  "items": [
+   [
+    "top-hold",
+    1
+   ],
+   [
+    "tuck-l-sit",
+    1
+   ],
+   [
+    "pike-hold",
+    1
+   ],
+   [
+    "dead-hang",
+    1
+   ]
+  ],
+  "publishAt": "2026-12-14T12:00:00+03:00"
+ },
+ {
+  "id": "L13",
+  "path": "v5/carousels/L13",
+  "title": "4 form mistakes keeping beginners stuck at home",
+  "items": [
+   [
+    "push-up",
+    1
+   ],
+   [
+    "hollow-hold",
+    1
+   ],
+   [
+    "assisted-pull-up",
+    1
+   ],
+   [
+    "nordic-negative",
+    1
+   ]
+  ],
+  "publishAt": "2026-12-15T12:00:00+03:00"
+ },
+ {
+  "id": "L14",
+  "path": "v5/carousels/L14",
+  "title": "4 things killing your progress with no gym",
+  "items": [
+   [
+    "bench-dip",
+    1
+   ],
+   [
+    "hanging-knee-raise",
+    1
+   ],
+   [
+    "pike-push-up",
+    1
+   ],
+   [
+    "squat",
+    1
+   ]
+  ],
+  "publishAt": "2026-12-16T12:00:00+03:00"
+ },
+ {
+  "id": "L15",
+  "path": "v5/carousels/L15",
+  "title": "Fix these 4 and your home workouts finally work",
+  "items": [
+   [
+    "negative-pull-up",
+    1
+   ],
+   [
+    "sit-to-stand",
+    1
+   ],
+   [
+    "l-sit",
+    1
+   ],
+   [
+    "scap-pull",
+    1
+   ]
+  ],
+  "publishAt": "2026-12-17T12:00:00+03:00"
+ },
+ {
+  "id": "L16",
+  "path": "v5/carousels/L16",
+  "title": "4 form mistakes keeping beginners stuck at home",
+  "items": [
+   [
+    "knee-plank",
+    1
+   ],
+   [
+    "decline-push-up",
+    1
+   ],
+   [
+    "inverted-row",
+    1
+   ],
+   [
+    "wall-push-up",
+    1
+   ]
+  ],
+  "publishAt": "2026-12-18T12:00:00+03:00"
+ },
+ {
+  "id": "L17",
+  "path": "v5/carousels/L17",
+  "title": "4 things killing your progress with no gym",
+  "items": [
+   [
+    "side-plank",
+    1
+   ],
+   [
+    "pull-up",
+    1
+   ],
+   [
+    "plank",
+    1
+   ],
+   [
+    "dip-support",
+    1
+   ]
+  ],
+  "publishAt": "2026-12-19T12:00:00+03:00"
+ },
+ {
+  "id": "L18",
+  "path": "v5/carousels/L18",
+  "title": "Fix these 4 and your home workouts finally work",
+  "items": [
+   [
+    "bird-dog",
+    1
+   ],
+   [
+    "frog-stand",
+    1
+   ],
+   [
+    "reverse-lunge",
+    1
+   ],
+   [
+    "incline-push-up",
+    1
+   ]
+  ],
+  "publishAt": "2026-12-20T12:00:00+03:00"
+ },
+ {
+  "id": "L19",
+  "path": "v5/carousels/L19",
+  "title": "4 form mistakes keeping beginners stuck at home",
+  "items": [
+   [
+    "knee-push-up",
+    1
+   ],
+   [
+    "split-squat",
+    1
+   ],
+   [
+    "bridge-march",
+    1
+   ],
+   [
+    "wall-handstand",
+    1
+   ]
+  ],
+  "publishAt": "2026-12-21T12:00:00+03:00"
+ },
+ {
+  "id": "L20",
+  "path": "v5/carousels/L20",
+  "title": "4 things killing your progress with no gym",
+  "items": [
+   [
+    "wall-walk",
+    1
+   ],
+   [
+    "dead-bug",
+    1
+   ],
+   [
+    "dip",
+    1
+   ],
+   [
+    "snow-angel",
+    1
+   ]
+  ],
+  "publishAt": "2026-12-22T12:00:00+03:00"
+ },
+ {
+  "id": "L21",
+  "path": "v5/carousels/L21",
+  "title": "Fix these 4 and your home workouts finally work",
+  "items": [
+   [
+    "tuck-hollow",
+    1
+   ],
+   [
+    "prone-w-raise",
+    1
+   ],
+   [
+    "glute-bridge",
+    1
+   ],
+   [
+    "tempo-push-up",
+    1
+   ]
+  ],
+  "publishAt": "2026-12-23T12:00:00+03:00"
+ },
+ {
+  "id": "L22",
+  "path": "v5/carousels/L22",
+  "title": "4 form mistakes keeping beginners stuck at home",
+  "items": [
+   [
+    "assisted-pistol",
+    1
+   ],
+   [
+    "calf-raise",
+    1
+   ],
+   [
+    "hip-hinge",
+    0
+   ],
+   [
+    "top-hold",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-24T12:00:00+03:00"
+ },
+ {
+  "id": "L23",
+  "path": "v5/carousels/L23",
+  "title": "4 things killing your progress with no gym",
+  "items": [
+   [
+    "tuck-l-sit",
+    0
+   ],
+   [
+    "pike-hold",
+    0
+   ],
+   [
+    "dead-hang",
+    0
+   ],
+   [
+    "push-up",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-25T12:00:00+03:00"
+ },
+ {
+  "id": "L24",
+  "path": "v5/carousels/L24",
+  "title": "Fix these 4 and your home workouts finally work",
+  "items": [
+   [
+    "hollow-hold",
+    0
+   ],
+   [
+    "assisted-pull-up",
+    0
+   ],
+   [
+    "nordic-negative",
+    0
+   ],
+   [
+    "bench-dip",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-26T12:00:00+03:00"
+ },
+ {
+  "id": "L25",
+  "path": "v5/carousels/L25",
+  "title": "4 form mistakes keeping beginners stuck at home",
+  "items": [
+   [
+    "hanging-knee-raise",
+    0
+   ],
+   [
+    "pike-push-up",
+    0
+   ],
+   [
+    "squat",
+    0
+   ],
+   [
+    "negative-pull-up",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-27T12:00:00+03:00"
+ },
+ {
+  "id": "L26",
+  "path": "v5/carousels/L26",
+  "title": "4 things killing your progress with no gym",
+  "items": [
+   [
+    "sit-to-stand",
+    0
+   ],
+   [
+    "l-sit",
+    0
+   ],
+   [
+    "scap-pull",
+    0
+   ],
+   [
+    "knee-plank",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-28T12:00:00+03:00"
+ },
+ {
+  "id": "L27",
+  "path": "v5/carousels/L27",
+  "title": "Fix these 4 and your home workouts finally work",
+  "items": [
+   [
+    "decline-push-up",
+    0
+   ],
+   [
+    "inverted-row",
+    0
+   ],
+   [
+    "wall-push-up",
+    0
+   ],
+   [
+    "side-plank",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-29T12:00:00+03:00"
+ },
+ {
+  "id": "L28",
+  "path": "v5/carousels/L28",
+  "title": "4 form mistakes keeping beginners stuck at home",
+  "items": [
+   [
+    "pull-up",
+    0
+   ],
+   [
+    "plank",
+    0
+   ],
+   [
+    "dip-support",
+    0
+   ],
+   [
+    "bird-dog",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-30T12:00:00+03:00"
+ },
+ {
+  "id": "L29",
+  "path": "v5/carousels/L29",
+  "title": "4 things killing your progress with no gym",
+  "items": [
+   [
+    "frog-stand",
+    0
+   ],
+   [
+    "reverse-lunge",
+    0
+   ],
+   [
+    "incline-push-up",
+    0
+   ],
+   [
+    "knee-push-up",
+    0
+   ]
+  ],
+  "publishAt": "2026-12-31T12:00:00+03:00"
+ },
+ {
+  "id": "L30",
+  "path": "v5/carousels/L30",
+  "title": "Fix these 4 and your home workouts finally work",
+  "items": [
+   [
+    "split-squat",
+    0
+   ],
+   [
+    "bridge-march",
+    0
+   ],
+   [
+    "wall-handstand",
+    0
+   ],
+   [
+    "wall-walk",
+    0
+   ]
+  ],
+  "publishAt": "2027-01-01T12:00:00+03:00"
+ }
+]
